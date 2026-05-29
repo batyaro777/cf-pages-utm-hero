@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Demo: UTM hero swap on edge</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 60px auto; padding: 24px; }
+  .hero-eyebrow { font-size: 13px; text-transform: uppercase; color: #666; margin-bottom: 16px; }
+  h1 { font-size: 48px; line-height: 1.1; margin: 0 0 24px; }
+  h1 span:last-child { color: #888; }
+  p { font-size: 18px; line-height: 1.5; color: #333; }
+  .btn-primary { display: inline-block; margin-top: 32px; padding: 16px 32px;
+                 background: #1A1A1A; color: white; text-decoration: none; border-radius: 8px; }
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span data-offer-slot="eyebrow">Для собственников</span>
+  </div>
+  <h1>
+    <span data-offer-slot="h1">Главный заголовок по умолчанию.</span>
+    <br>
+    <span data-offer-slot="h1-sub">Подзаголовок второго уровня.</span>
+  </h1>
+  <p data-offer-slot="lede">Параграф под заголовком — для широкого SEO-запроса.</p>
+  <a href="#cta" class="btn-primary">
+    <span data-offer-slot="cta">Записаться (бесплатно)</span>
+  </a>
+</section>
+</body>
+</html>
